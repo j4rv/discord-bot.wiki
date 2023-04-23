@@ -17,7 +17,7 @@
 
 ### Mod only:
 - **!roleIds**: The bot DMs you this server roles and IDs
-- **!react4Roles**: Makes a message of "React with X to get Y role", ask Jarv on how to use it
+- **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help
 - **!addCommand [!key] [response]**: Adds a simple command
 - **!removeCommand [!key]**: Removes a simple command
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
