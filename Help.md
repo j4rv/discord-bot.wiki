@@ -17,6 +17,7 @@
 - **!randomDomainRun (set A) (set B)**: Generates two random Lv20 Genshin Impact artifacts from the input sets
   - Example: !randomDomainRun (Deepwood) (Gilded)
 - **!shoot @user**: Shoot another user, gives them the "Shadow Realm" (or other configured role) temporarily to them
+  - See: https://github.com/j4rv/discord-bot/wiki/Shoot
 
 ### Mod only:
 - **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
