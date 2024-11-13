@@ -18,6 +18,13 @@
   - Example: !randomDomainRun (Deepwood) (Gilded)
 - **!shoot @user**: Shoot another user, gives them the "Shadow Realm" (or other configured role) temporarily to them
   - See: https://github.com/j4rv/discord-bot/wiki/Shoot
+- **!pp**: Just try it
+- **/8ball**: Ask the all knowing 8 Ball
+- **/avatar**: Get the full image of a user's pfp
+- **/character**: Generate a random Genshin Impact character, changes daily
+- **/genshin_chances**: The chances you get a Genshin Impact character and weapon with a specific amount of pulls and pity saved
+- **/star_rail_chances**: The chances you get a HSR character and lightcone with a specific amount of pulls and pity saved
+- **/strongbox**: Generates X amount of artifacts and returns them in the GOOD format (useable on Genshin Optimizer for example)
 
 ### Mod only:
 - **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
