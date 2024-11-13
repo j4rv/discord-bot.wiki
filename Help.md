@@ -19,14 +19,19 @@
 - **!shoot @user**: Shoot another user, gives them the "Shadow Realm" (or other configured role) temporarily to them
 
 ### Mod only:
-- **!roleIds**: The bot DMs you this server roles and IDs
-- **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help
+- **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
+- **/warnings (user)**: Lists the warnings sent to one user from that server
+- **!fixBadEmbedLinks**: The bot will replace messages with twitter/pixiv links with fxtwitter/phixiv links
+  - Use it again to disable it
+- **!messageLogs**: The bot will add message edits/deletions done in the server to that channel
 - **!addCommand [!key] [response]**: Adds a simple command
   - Example: !addCommand !rules Don't be a dick
 - **!removeCommand [!key]**: Removes a simple command
 - **!listCommands**: Lists all current simple commands
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
 - **!preventSpamming**: Prevents users from spamming commands in the channel
+- **!roleIds**: The bot DMs you this server roles and IDs
+- **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help
 - **!setcustomtimeoutrole [rolename]**: Use another role for !shoot in the server. The default is "Shadow Realm"
   - Example: !setcustomtimeoutrole Deadge
 
