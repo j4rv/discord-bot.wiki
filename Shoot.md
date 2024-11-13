@@ -8,11 +8,10 @@ Jarv Bot lets you shoot other users with !shoot, this adds a temporary role to t
 
 ### Configuration
 
-The bot needs **"Manage Roles" permissions** in the server for this command to work.
-
-By default, the role the bot will try to use is "Shadow Realm".
-
-You can configure a custom role with !setcustomtimeoutrole [rolename].
+ - The bot needs **"Manage Roles" permissions** in the server for this command to work.
+ - The configured timeout role must be **below** Jarv Bot's role, otherwise it can't add/remove the role from others.
+ - By default, the role the bot will try to use is "Shadow Realm".
+   - You can configure a custom role with !setcustomtimeoutrole [rolename].
 
 Example:  
 `!setcustomtimeoutrole Deadge`
