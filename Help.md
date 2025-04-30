@@ -35,7 +35,8 @@
 - **!addCommand [!key] [response]**: Adds a simple command
   - Example: !addCommand !rules Don't be a dick
 - **!removeCommand [!key]**: Removes a simple command
-- **!listCommands**: Lists all current simple commands
+- **!listCommands -page 1**: Lists all simple commands available in the current server
+- **!listServerCommands -page 1**: Lists all simple commands created in the current server
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
 - **!preventSpamming**: Prevents users from spamming commands in the channel
 - **!roleIds**: The bot DMs you this server roles and IDs
