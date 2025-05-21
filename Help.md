@@ -35,14 +35,13 @@
 - **!addCommand [!key] [response]**: Adds a simple command
   - Example: !addCommand !rules Don't be a dick
 - **!removeCommand [!key]**: Removes a simple command
-- **!listCommands -page 1**: Lists all simple commands available in the current server
-- **!listServerCommands -page 1**: Lists all simple commands created in the current server
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
 - **!preventSpamming**: Prevents users from spamming commands in the channel
 - **!roleIds**: The bot DMs you this server roles and IDs
 - **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help
 - **!setcustomtimeoutrole [rolename]**: Use another role for !shoot in the server. The default is "Shadow Realm"
   - Example: !setcustomtimeoutrole Deadge
+- **Command listing**: See: https://github.com/j4rv/discord-bot/wiki/Command-Listing
 
 ### Admin only:
 - **!addGlobalCommand [!key] [response]**: Adds a simple command globally
