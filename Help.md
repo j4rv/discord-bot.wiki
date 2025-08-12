@@ -29,13 +29,14 @@
 ### Mod only:
 - **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
 - **/warnings (user)**: Lists the warnings sent to one user from that server
-- **!errorshere**: Sets the channel where the bot will send errors that happen in your server ⚠️
+- **!errorsHere**: Sets the channel where the bot will send errors that happen in your server ⚠️
 - **!fixBadEmbedLinks**: The bot will replace messages with twitter/pixiv links with fxtwitter/phixiv links ⭐
   - Use it again to disable it
 - **!messageLogs**: The bot will add message edits/deletions done in the server to that channel ⚠️
 - **!addCommand [!key] [response]**: Adds a simple command
   - Example: !addCommand !rules Don't be a dick
-- **!removeCommand [!key]**: Removes a simple command
+- **!replaceCommand [!key] [response]**: Adds or overwrites a simple command
+- **!removeCommand [!key]**: Removes a simple command, deleteCommand does the same thing
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
 - **!preventSpamming**: Prevents users from spamming commands in the channel
 - **!roleIds**: The bot DMs you this server roles and IDs
