@@ -1,4 +1,4 @@
-Only admins can place and check mines.
+**Only admins can place and check mines.**
 
 ## `!placemines`
 
@@ -27,18 +27,27 @@ Places a number of “mines” in a Discord channel or server.
 !placemines -w 123123123123123123 -m '<user> met Reze!'
 ```
 
-## !checkmines
+---
+
+## `!checkmines`
 
 Lists the mines placed in the server, and their IDs.
 
-## !removemines
+---
+
+## `!removemines`
 
 Removes the mines with the specified ID.
 
+#### Examples
+
 ```
 !removemines 20
+!removemines 302
 ```
 
-## !removeservermines
+---
+
+## `!removeservermines`
 
 Removes all the mines in the server.
