@@ -44,6 +44,7 @@
 - **!setcustomtimeoutrole [rolename]**: Use another role for !shoot in the server. The default is "Shadow Realm" ⚠️
   - Example: !setcustomtimeoutrole Deadge
 - **Command listing**: See: https://github.com/j4rv/discord-bot/wiki/Command-Listing
+- **Mines!**: See: https://github.com/j4rv/discord-bot/wiki/Mines
 
 ### Admin only:
 - **!addGlobalCommand [!key] [response]**: Adds a simple command globally
