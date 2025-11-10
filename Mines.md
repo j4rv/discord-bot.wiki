@@ -13,7 +13,7 @@ Places a number of “mines” in a Discord channel or server.
 | Flag                     | Name               | Type   | Default | Description                                                        |
 | ------------------------ | ------------------ | ------ | ------- | ------------------------------------------------------------------ |
 | `-w`, `--where`          | `Where`            | string | `""`    | Channel ID to target. Empty means all channels in the guild.       |
-| `-g`, `--guild`          | `Guild`            | string | `""`    | Guild ID. Required when used by an admin outside the target guild. |
+| `-g`, `--guild`          | `Guild`            | string | `""`    | Guild ID. Only for the bot admin.                                  |
 | `-c`, `--chance`         | `ChancePercentage` | float  | `5.0`   | Chance (as a percentage) for a message to trigger a mine.          |
 | `-a`, `--amount`         | `Amount`           | int    | `10`    | Number of mines to place.                                          |
 | `-d`, `--duration`       | `Duration`         | string | `2m`    | How long the timeout role will last (format `99h99m99s`).          |
