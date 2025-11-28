@@ -2,7 +2,7 @@
 
 ### Anyone:
 - **!source**: Links to the bot's source code (redundant since you are here!)
-- **!remindme [99h 99m 99s] [message]**: Reminds you of the message after the specified time has passed (⚠️ BETA)
+- **!remindme [99d 99h 99m 99s] [message]**: Reminds you of the message after the specified time has passed
 - **!roll [99]**: Rolls a dice with the specified sides amount
   - Example: !roll 20
 - **!genshinDailyCheckIn**: Will remind you to do the Genshin Daily Check-In
@@ -30,6 +30,7 @@
 - **!addmod @user**: Enables the user to act like a Jarv Bot mod in the server without needing the server 'Administrator' permission ⭐
 - **!removemod @user**: The opposite of the command above
 - **!checkmods**: Checks the configured mods in the server
+
 - **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
 - **/warnings (user)**: Lists the warnings sent to one user from that server
 - **!errorsHere**: Sets the channel where the bot will send errors that happen in your server ⚠️
@@ -40,13 +41,13 @@
   - Example: !addCommand !rules Don't be a dick
 - **!replaceCommand [!key] [response]**: Adds or overwrites a simple command
 - **!removeCommand [!key]**: Removes a simple command, deleteCommand does the same thing
+- **Command listing**: See: https://github.com/j4rv/discord-bot/wiki/Command-Listing
 - **!allowSpamming**: Lets users call as many commands as they want in the channel
 - **!preventSpamming**: Prevents users from spamming commands in the channel
 - **!roleIds**: The bot DMs you this server roles and IDs
 - **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help ⭐
 - **!setcustomtimeoutrole [rolename]**: Use another role for !shoot in the server. The default is "Shadow Realm" ⚠️
   - Example: !setcustomtimeoutrole Deadge
-- **Command listing**: See: https://github.com/j4rv/discord-bot/wiki/Command-Listing
 - **Mines!**: See: https://github.com/j4rv/discord-bot/wiki/Mines ⭐
 
 ### Admin only:
