@@ -27,9 +27,14 @@
 - **/strongbox**: Generates X amount of artifacts and returns them in the GOOD format (useable on Genshin Optimizer for example)
 
 ### Mod only:
+
+#### Only for users with the 'Administration' server permission, or added as a mod using the following commands:
+
 - **!addmod @user**: Enables the user to act like a Jarv Bot mod in the server without needing the server 'Administrator' permission ⭐
 - **!removemod @user**: The opposite of the command above
 - **!checkmods**: Checks the configured mods in the server
+
+***
 
 - **/warn (user) (reason) (ping)**: Warns an user, sending them a direct message with the reason if ping is set to true
 - **/warnings (user)**: Lists the warnings sent to one user from that server
