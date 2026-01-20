@@ -26,6 +26,8 @@
 !setcustomtimeoutrole ROLENAME
 ```
 
+* The configured role should be below Jarvbot's role and Jarvbot needs "Manage roles" permissions to add/remove users to it.
+
 ## Channel Spamming
 
 * Channels are **not spammable by default**.
