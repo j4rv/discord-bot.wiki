@@ -3,8 +3,9 @@
 ### Anyone:
 - **!source**: Links to the bot's source code (redundant since you are here!)
 - **!remindme [99d 99h 99m 99s] [message]**: Reminds you of the message after the specified time has passed
+- **!minesweeper**: Play a Minesweeper game ⭐
+- **!trivia**: Play a Trivia game ⭐
 - **!roll [99]**: Rolls a dice with the specified sides amount
-  - Example: !roll 20
 - **!genshinDailyCheckIn**: Will remind you to do the Genshin Daily Check-In
 - **!genshinDailyCheckInStop**: The bot will stop reminding you to do the Genshin Daily Check-In
 - **!parametricTransformer**: Will remind you to use the Parametric Transformer every 7 days. Use it again to reset the reminder
