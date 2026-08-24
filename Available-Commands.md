@@ -57,6 +57,7 @@
   - Example: !setcustomtimeoutrole Deadge
 - **!uwujail @user**: Try it with someone :3c ⭐
   - Needs the "Manage Webhooks" permission to look right
+  - !uwurelease to undo it
 - **Mines!**: See: https://github.com/j4rv/discord-bot/wiki/Mines ⭐
 
 ### Admin only:
