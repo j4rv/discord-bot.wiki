@@ -41,6 +41,7 @@
 - **/warnings (user)**: Lists the warnings sent to one user from that server
 - **!errorsHere**: Sets the channel where the bot will send errors that happen in your server ⚠️
 - **!fixBadEmbedLinks**: The bot will replace messages with twitter/pixiv links with fxtwitter/phixiv links ⭐
+  - Needs the "Manage Webhooks" permission to look right
   - Use it again to disable it
 - **!messageLogs**: The bot will add message edits/deletions done in the server to that channel ⚠️
 - **!addCommand [!key] [response]**: Adds a simple command
@@ -54,6 +55,8 @@
 - **!react4Roles**: Check: https://github.com/j4rv/discord-bot/wiki/React4Roles-Help ⭐
 - **!setcustomtimeoutrole [rolename]**: Use another role for !shoot in the server. The default is "Shadow Realm" ⚠️
   - Example: !setcustomtimeoutrole Deadge
+- **!uwujail @user**: Try it with someone :3c ⭐
+  - Needs the "Manage Webhooks" permission to look right
 - **Mines!**: See: https://github.com/j4rv/discord-bot/wiki/Mines ⭐
 
 ### Admin only:
