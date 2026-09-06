@@ -43,6 +43,7 @@
 - **!fixBadEmbedLinks**: The bot will replace messages with twitter/pixiv links with fxtwitter/phixiv links ⭐
   - Needs the "Manage Webhooks" permission to look right
   - Use it again to disable it
+  - Also removes some tracking URL params, like ?q=1843765234599 on Youtube vids
 - **!messageLogs**: The bot will add message edits/deletions done in the server to that channel ⚠️
 - **!addCommand [!key] [response]**: Adds a simple command
   - Example: !addCommand !rules Don't be a dick
